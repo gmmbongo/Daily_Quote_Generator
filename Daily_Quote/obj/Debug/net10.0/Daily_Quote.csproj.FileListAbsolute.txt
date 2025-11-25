@@ -1,0 +1,14 @@
+D:\CodeYou\August_2025\Daily_Quote_Generator\Daily_Quote\bin\Debug\net10.0\Daily_Quote.exe
+D:\CodeYou\August_2025\Daily_Quote_Generator\Daily_Quote\bin\Debug\net10.0\Daily_Quote.deps.json
+D:\CodeYou\August_2025\Daily_Quote_Generator\Daily_Quote\bin\Debug\net10.0\Daily_Quote.runtimeconfig.json
+D:\CodeYou\August_2025\Daily_Quote_Generator\Daily_Quote\bin\Debug\net10.0\Daily_Quote.dll
+D:\CodeYou\August_2025\Daily_Quote_Generator\Daily_Quote\bin\Debug\net10.0\Daily_Quote.pdb
+D:\CodeYou\August_2025\Daily_Quote_Generator\Daily_Quote\obj\Debug\net10.0\Daily_Quote.GeneratedMSBuildEditorConfig.editorconfig
+D:\CodeYou\August_2025\Daily_Quote_Generator\Daily_Quote\obj\Debug\net10.0\Daily_Quote.AssemblyInfoInputs.cache
+D:\CodeYou\August_2025\Daily_Quote_Generator\Daily_Quote\obj\Debug\net10.0\Daily_Quote.AssemblyInfo.cs
+D:\CodeYou\August_2025\Daily_Quote_Generator\Daily_Quote\obj\Debug\net10.0\Daily_Quote.csproj.CoreCompileInputs.cache
+D:\CodeYou\August_2025\Daily_Quote_Generator\Daily_Quote\obj\Debug\net10.0\Daily_Quote.dll
+D:\CodeYou\August_2025\Daily_Quote_Generator\Daily_Quote\obj\Debug\net10.0\refint\Daily_Quote.dll
+D:\CodeYou\August_2025\Daily_Quote_Generator\Daily_Quote\obj\Debug\net10.0\Daily_Quote.pdb
+D:\CodeYou\August_2025\Daily_Quote_Generator\Daily_Quote\obj\Debug\net10.0\Daily_Quote.genruntimeconfig.cache
+D:\CodeYou\August_2025\Daily_Quote_Generator\Daily_Quote\obj\Debug\net10.0\ref\Daily_Quote.dll
